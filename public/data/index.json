@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-05",
   "stocks": [
     {
       "stockId": "2330",
       "name": "台積電",
-      "lastDate": "2026-12-03",
-      "days": 147
+      "lastDate": "2026-12-04",
+      "days": 148
     },
     {
       "stockId": "2454",
       "name": "聯發科",
-      "lastDate": "2026-12-03",
-      "days": 147
+      "lastDate": "2026-12-04",
+      "days": 148
     },
     {
       "stockId": "2308",
       "name": "台達電",
-      "lastDate": "2026-12-03",
-      "days": 147
+      "lastDate": "2026-12-04",
+      "days": 148
     }
   ]
 }
